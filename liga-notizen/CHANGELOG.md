@@ -7,6 +7,10 @@ View, Sprachdateien, CSRF-Schutz, Hook-Integration).
 Vor der Übernahme sicherheitsgeprüft - kritische Lücken gefunden und
 behoben (siehe unten).
 
+## Version 1.2.2
+
+- homepage in addon.json zeigt auf die umbenannte GitHub-Organisation (github.com/lmonext/...), damit der Update-Check im Addon-Manager Releases ohne Umweg über die alte Adresse findet (addon.json).
+
 ## Version 1.2.0 (Vollständige Mehrsprachigkeit)
 
 - Feature (auf Wunsch): die gesamte Funktionalität ist jetzt über Sprachdateien steuerbar statt fest auf Deutsch programmiert zu sein. Betrifft handler_notizen.php 1.2.0 (alle Flash-/Fehlermeldungen) und view_notizen.php 1.2.0 (komplette Admin-Oberfläche: Labels, Buttons, Farb-Bezeichnungen, Platzhalter, Bestätigungsdialoge, Leer-Zustände).
